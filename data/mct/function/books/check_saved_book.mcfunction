@@ -19,4 +19,4 @@ execute if score #exp_i mct_const < #saved_len mct_const run function mct:books/
 # Spawn the pre-filled book via macro
 function mct:books/give_prefilled_book with storage mct:temp export
 
-tellraw @s [{"text":"<MCT> ","color":"aqua"},{"text":"Here's your saved Milestone Book! Edit any page, hold it in your main hand, and click ","color":"white"},{"text":"[Save Book]","color":"gold","bold":true,"click_event":{"action":"run_command","command":"trigger mct_admin set 2"}},{"text":" to update your Goals and Milestones.","color":"white"}]
+tellraw @s [{"text":"<MCT> ","color":"aqua"},{"text":"Here's your saved Milestone Book! Edit any page, hold it in your main hand, and click ","color":"white"},{"text":"[Save Book]","color":"gold","bold":true,"click_event":{"action":"run_command","command":"trigger mct_book set 2"}},{"text":" to update your Goals and Milestones.","color":"white"}]

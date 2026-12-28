@@ -1,6 +1,9 @@
 # Welcome Message for New Players (only after initialization and setup prompt)
 execute as @a[tag=!mct_joined,tag=!mct_setup_pending] if score #initialized mct_const matches 1 run function mct:onboarding/welcome_new
 
+# If any color was freed since this player's last check, make sure they still own theirs
+execute as @a[tag=mct_active] unless score @s mct_epoch = #free_epoch mct_slots run function mct:onboarding/check_owner
+
 # Menu Triggers (1 = Main Menu, 2+ = Onboarding / Choose Color)
 execute as @a[scores={MCT=1}] unless score #elhc mct_elhc matches 1 run dialog show @s mct:main_menu
 execute as @a[scores={MCT=1}] if score #elhc mct_elhc matches 1 run dialog show @s mct:main_menu_elhc

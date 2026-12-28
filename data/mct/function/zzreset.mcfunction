@@ -23,6 +23,7 @@ scoreboard objectives remove mct_slots
 scoreboard objectives remove mct_player
 scoreboard objectives remove mct_last_amt
 scoreboard objectives remove mct_last_grp
+scoreboard objectives remove mct_epoch
 
 # Remove all player objectives
 scoreboard objectives remove mct_p1
@@ -117,5 +118,6 @@ data remove storage mct:temp slot_data
 data remove storage mct:temp solo
 data remove storage mct:temp split
 data remove storage mct:temp view
+data remove storage mct:temp owner
 
 tellraw @a [{"text":"<MCT> ","color":"red"},{"text":"All scoreboards, teams, and data have been wiped. Run /reload to start fresh.","color":"yellow"}]

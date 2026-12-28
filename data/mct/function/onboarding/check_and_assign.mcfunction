@@ -6,6 +6,7 @@ $execute if score #slot_$(id) mct_slots matches 1 run return 0
 $scoreboard players set #slot_$(id) mct_slots 1
 $scoreboard players set @s mct_player $(id)
 tag @s add mct_active
+scoreboard players operation @s mct_epoch = #free_epoch mct_slots
 tag @s remove mct_global_view
 
 # Set default on-server vs offline sync functionaity (off/opt-out)
