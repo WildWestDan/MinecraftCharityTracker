@@ -1,0 +1,75 @@
+{
+  "type": "minecraft:multi_action",
+  "title": { "text": "Split Donations", "color": "aqua" },
+  "columns": 2,
+  "inputs": [
+    {
+      "type": "minecraft:text",
+      "key": "dollars",
+      "label": { "text": "Dollars (Whole Number)", "color": "aqua" },
+      "max_length": 6
+    },
+    {
+      "type": "minecraft:text",
+      "key": "cents",
+      "label": { "text": "Cents (MUST be 2 Digits: 00-99)", "color": "aqua" },
+      "initial": "00",
+      "max_length": 2
+    }
+  ],
+  "actions": [
+    {
+      "label": { "text": "Add: Include Group", "color": "green" },
+      "tooltip":
+        { "text": "Counts toward your total, your on-server total and the group total.", "color": "white" },
+      "action": {
+        "type": "dynamic/run_command",
+        "template": "trigger mct_dono_add_server set $(dollars)$(cents)"
+      }
+    },
+    {
+      "label": { "text": "Subtract: Include Group", "color": "red" },
+      "tooltip":
+        { "text": "Removes from your total, your on-server total and the group total.", "color": "white" },      
+      "action": {
+        "type": "dynamic/run_command",
+        "template": "trigger mct_dono_remove_server set $(dollars)$(cents)"
+      }
+    },
+    {
+      "label": { "text": "Add: Just My Total", "color": "green" },
+      
+      "tooltip":
+        { "text": "Counts toward your total only (e.g. donations raised off this server).", "color": "white" },      "action": {
+        "type": "dynamic/run_command",
+        "template": "trigger mct_dono_add_elsewhere set $(dollars)$(cents)"
+      }
+    },
+    {
+      "label": { "text": "Subtract: Just My Total", "color": "red" },
+      "tooltip":
+        { "text": "Removes from your total only. The group total is not changed.", "color": "white" },      
+      "action": {
+        "type": "dynamic/run_command",
+        "template": "trigger mct_dono_remove_elsewhere set $(dollars)$(cents)"
+      }
+    },
+    {
+      "label": { "text": "Set Personal Total", "color": "aqua" },
+      "tooltip": { "text": "Changes your total to exactly this amount. The group total is not changed.", "color": "white" },
+      "action": {
+        "type": "dynamic/run_command",
+        "template": "trigger mct_dono_set set $(dollars)$(cents)"
+      }
+    },
+    {
+      "label": { "text": "Undo Last", "color": "yellow" },
+      "tooltip": { "text": "Reverses your last Add or Subtract (once).", "color": "white" },
+      "action": { "type": "run_command", "command": "trigger mct_dono_undo" }
+    }
+  ],
+  "exit_action": {
+    "label": { "text": "← Main Menu", "color": "light_purple" },
+    "action": { "type": "show_dialog", "dialog": "mct:main_menu" }
+  }
+}
