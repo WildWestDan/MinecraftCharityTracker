@@ -47,7 +47,9 @@
       "label": { "text": "Split Totals", "color": "yellow" },
       "width": 165,
       "tooltip": [
-        { "text": "Track campaign donations and on-server donations separately.\n\nUse this if you only want to count the money you raised while playing on this server towards the server group total.", "color": "white" }
+        { "text": "Track campaign donations and on-server donations separately.\n\nUse this if you want to count", "color": "white" },
+        { "text": " only the money you raised while playing on this server", "color": "red", "italic": true},
+        { "text": " towards the server group total.", "color": "white" }
       ],
       "action": { "type": "run_command", "command": "trigger mct_server_total set 1" }
     },
