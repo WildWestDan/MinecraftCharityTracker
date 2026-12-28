@@ -22,4 +22,11 @@ execute store result storage mct:temp pd.scnt int 1 run scoreboard players get #
 data modify storage mct:temp pd.spad set value ""
 execute if score #s_cnt mct_const matches 0..9 run data modify storage mct:temp pd.spad set value "0"
 
+# Headings: default first, then this player's own if they set one
+data modify storage mct:temp pd.l_personal set value "Personal Total"
+execute if score #is_group_mode mct_const matches 0 run data modify storage mct:temp pd.l_personal set value "Current Total"
+$data modify storage mct:temp pd.l_personal set from storage mct:players p$(id).labels.personal
+data modify storage mct:temp pd.l_server set value "On Server"
+$data modify storage mct:temp pd.l_server set from storage mct:players p$(id).labels.server
+
 function mct:donos/write_personal_display with storage mct:temp pd

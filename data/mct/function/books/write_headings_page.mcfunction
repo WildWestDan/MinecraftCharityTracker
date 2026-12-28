@@ -1,0 +1,1 @@
+$data modify storage mct:temp export.pages append value "Headings\n$(title)\n$(personal)\n$(server)\n$(goal)\n\n-------------------\nEdit lines 2-5 to change your Display. Blank = default. Don't change line 1!"

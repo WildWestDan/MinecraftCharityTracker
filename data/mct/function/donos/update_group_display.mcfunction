@@ -8,6 +8,12 @@ execute store result storage mct:temp gd.cnt int 1 run scoreboard players get #g
 data modify storage mct:temp gd.pad set value ""
 execute if score #g_cnt mct_const matches 0..9 run data modify storage mct:temp gd.pad set value "0"
 
+# Heading: default first, then the custom one if set
+data modify storage mct:temp gd.l_total set value "Group Total"
+execute if score #is_group_mode mct_const matches 0 run data modify storage mct:temp gd.l_total set value "Current Total"
+execute if score #is_group_mode mct_const matches 0 run data modify storage mct:temp gd.l_total set from storage mct:global solo_labels.personal
+execute if score #is_group_mode mct_const matches 1 run data modify storage mct:temp gd.l_total set from storage mct:global labels.total
+
 # Write to Global Board
 function mct:donos/write_global_line with storage mct:temp gd
 

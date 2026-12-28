@@ -28,5 +28,7 @@ execute if score #active_count mct_const matches 1 unless score #group_locked mc
 
 # Save count for next comparison & refresh displays
 scoreboard players operation #prev_active_count mct_const = #active_count mct_const
+function mct:boards/update_global_title
+function mct:admin/update_group_goal
 function mct:donos/update_group_display
 function mct:boards/refresh_all_personal_totals

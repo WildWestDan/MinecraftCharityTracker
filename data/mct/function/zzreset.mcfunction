@@ -119,5 +119,9 @@ data remove storage mct:temp solo
 data remove storage mct:temp split
 data remove storage mct:temp view
 data remove storage mct:temp owner
+data remove storage mct:global labels
+data remove storage mct:global solo_labels
+data remove storage mct:temp head
+data remove storage mct:temp title
 
 tellraw @a [{"text":"<MCT> ","color":"red"},{"text":"All scoreboards, teams, and data have been wiped. Run /reload to start fresh.","color":"yellow"}]

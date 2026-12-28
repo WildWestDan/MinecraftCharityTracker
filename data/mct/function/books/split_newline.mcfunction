@@ -1,3 +1,4 @@
+data remove storage mct:temp split.rest
 data modify storage mct:temp split.line1 set value ""
 data modify storage mct:temp split.line2 set value ""
 execute store result score #str_len mct_const run data get storage mct:temp split.raw

@@ -6,6 +6,9 @@ $data modify storage mct:global data.campaign_goal set from storage mct:players 
 $data modify storage mct:global data.stretch_goal set from storage mct:players p$(id).stretch_goal
 $data modify storage mct:global data.goal_mode set from storage mct:players p$(id).goal_mode
 
+data remove storage mct:global solo_labels
+$data modify storage mct:global solo_labels set from storage mct:players p$(id).labels
+
 # Render active milestones onto mct_global
 scoreboard players set @s mct_admin 200
 function mct:admin/select_group_milestone

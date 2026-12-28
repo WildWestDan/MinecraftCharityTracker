@@ -1,0 +1,1 @@
+$scoreboard objectives modify $(obj) displayname {"text":"$(text)","color":"yellow","bold":true}
