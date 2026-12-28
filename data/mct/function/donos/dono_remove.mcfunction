@@ -32,7 +32,6 @@ execute if entity @s[tag=mct_active] run function mct:donos/fetch_personal_cents
 execute if entity @s[tag=mct_active] if score @s mct_dono_remove > #cur_p_cents mct_const run tellraw @s [{"text":"<MCT> ","color":"red"},{"text":"Cannot subtract more than your current personal total!","color":"white"}]
 execute if entity @s[tag=mct_active] if score @s mct_dono_remove > #cur_p_cents mct_const run return run scoreboard players reset @s mct_dono_remove
 
-
 # Guard 1b: In split mode, on-server removals can't exceed the on-server total
 execute if entity @s[tag=mct_active] run function mct:donos/fetch_server_cents with storage mct:temp dono
 execute if entity @s[tag=mct_active] unless score #is_undo mct_const matches 1 if score @s mct_server_optin matches 1 if score #affect_group mct_const matches 1 if score @s mct_dono_remove > #cur_s_cents mct_const run tellraw @s [{"text":"<MCT> ","color":"red"},{"text":"Cannot subtract more than your current on-server total!","color":"white"}]
