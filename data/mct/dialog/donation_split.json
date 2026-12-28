@@ -7,7 +7,6 @@
       "type": "minecraft:text",
       "key": "dollars",
       "label": { "text": "Dollars (Whole Number)", "color": "aqua" },
-      "initial": "0",
       "max_length": 6
     },
     {
