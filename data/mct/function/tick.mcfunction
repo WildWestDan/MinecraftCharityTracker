@@ -19,6 +19,9 @@ scoreboard players reset @a mct_donation
 scoreboard players enable @a mct_donation
 
 # Donation Math Triggers
+execute as @a[scores={mct_dono_set=1..}] run function mct:donos/set_personal_total
+scoreboard players reset @a mct_dono_set
+scoreboard players enable @a mct_dono_set
 execute as @a[scores={mct_dono_add=1..}] run scoreboard players set #dono_location mct_const 0
 execute as @a[scores={mct_dono_add=1..}] run function mct:donos/dono_add
 scoreboard players enable @a mct_dono_add

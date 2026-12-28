@@ -55,6 +55,14 @@
       }
     },
     {
+      "label": { "text": "Set Personal Total", "color": "aqua" },
+      "tooltip": { "text": "Changes your total to exactly this amount. The group total is not changed.", "color": "white" },
+      "action": {
+        "type": "dynamic/run_command",
+        "template": "trigger mct_dono_set set $(dollars)$(cents)"
+      }
+    },
+    {
       "label": { "text": "Undo Last", "color": "yellow" },
       "tooltip": { "text": "Reverses your last Add or Subtract (once).", "color": "white" },
       "action": { "type": "run_command", "command": "trigger mct_dono_undo" }

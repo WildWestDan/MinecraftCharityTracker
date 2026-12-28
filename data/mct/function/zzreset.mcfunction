@@ -64,6 +64,7 @@ scoreboard objectives remove mct_dono_add_server
 scoreboard objectives remove mct_dono_add_elsewhere
 scoreboard objectives remove mct_dono_remove_server
 scoreboard objectives remove mct_dono_remove_elsewhere
+scoreboard objectives remove mct_dono_set
 
 # Remove tags & storage
 tag @a remove mct_active

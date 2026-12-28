@@ -28,6 +28,7 @@ scoreboard objectives add mct_dono_add_server trigger
 scoreboard objectives add mct_dono_add_elsewhere trigger
 scoreboard objectives add mct_dono_remove_server trigger
 scoreboard objectives add mct_dono_remove_elsewhere trigger
+scoreboard objectives add mct_dono_set trigger
 
 # 16 Personal Team Scoreboards
 scoreboard objectives add mct_p1 dummy {"text":"FUNDRAISING","color":"yellow","bold":true}
