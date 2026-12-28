@@ -1,9 +1,12 @@
 # Solo Mode vs Group Mode labels
-execute if score #is_group_mode mct_const matches 0 if data storage mct:global data{goal_mode:"campaign"} run data modify storage mct:temp ggoal.label set value " - Campaign Goal"
-execute if score #is_group_mode mct_const matches 0 if data storage mct:global data{goal_mode:"stretch"} run data modify storage mct:temp ggoal.label set value " - Stretch Goal"
+execute if score #is_group_mode mct_const matches 0 if data storage mct:global data{goal_mode:"campaign"} run data modify storage mct:temp ggoal.label set value "Campaign Goal"
+execute if score #is_group_mode mct_const matches 0 if data storage mct:global data{goal_mode:"stretch"} run data modify storage mct:temp ggoal.label set value "Stretch Goal"
 
-execute if score #is_group_mode mct_const matches 1 if data storage mct:global data{goal_mode:"campaign"} run data modify storage mct:temp ggoal.label set value " - Group Goal"
-execute if score #is_group_mode mct_const matches 1 if data storage mct:global data{goal_mode:"stretch"} run data modify storage mct:temp ggoal.label set value " - Stretch Goal"
+execute if score #is_group_mode mct_const matches 1 if data storage mct:global data{goal_mode:"campaign"} run data modify storage mct:temp ggoal.label set value "Group Goal"
+execute if score #is_group_mode mct_const matches 1 if data storage mct:global data{goal_mode:"stretch"} run data modify storage mct:temp ggoal.label set value "Stretch Goal"
+
+execute if score #is_group_mode mct_const matches 0 if data storage mct:global data{goal_mode:"campaign"} run data modify storage mct:temp ggoal.label set from storage mct:global solo_labels.goal
+execute if score #is_group_mode mct_const matches 1 if data storage mct:global data{goal_mode:"campaign"} run data modify storage mct:temp ggoal.label set from storage mct:global labels.goal
 
 # Copy the goal value
 execute if data storage mct:global data{goal_mode:"campaign"} run data modify storage mct:temp ggoal.val set from storage mct:global data.campaign_goal

@@ -54,6 +54,10 @@ execute if entity @s[tag=mct_active] run function mct:donos/sub_personal_cents w
 # Subtract from Server total when this removal counts toward the group
 execute if entity @s[tag=mct_active] if score #affect_group mct_const matches 1 run function mct:donos/sub_server_cents with storage mct:temp dono
 
+# Switch Stretch -> Campaign if this dropped a total back below its goal
+execute if entity @s[tag=mct_active] run function mct:boards/revert_personal_goal with storage mct:temp dono
+execute if score #affect_group mct_const matches 1 run function mct:admin/revert_group_goal
+
 # Update Personal & Group Displays
 execute if entity @s[tag=mct_active] run function mct:donos/update_personal_display
 function mct:donos/update_group_display

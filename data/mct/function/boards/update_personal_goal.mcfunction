@@ -1,7 +1,8 @@
-$execute if data storage mct:players p$(id){goal_mode:"campaign"} run data modify storage mct:temp goal_fmt.label set value " - Campaign Goal"
+$execute if data storage mct:players p$(id){goal_mode:"campaign"} run data modify storage mct:temp goal_fmt.label set value "Campaign Goal"
+$execute if data storage mct:players p$(id){goal_mode:"campaign"} run data modify storage mct:temp goal_fmt.label set from storage mct:players p$(id).labels.goal
 $execute if data storage mct:players p$(id){goal_mode:"campaign"} run data modify storage mct:temp goal_fmt.val set from storage mct:players p$(id).campaign_goal
 
-$execute if data storage mct:players p$(id){goal_mode:"stretch"} run data modify storage mct:temp goal_fmt.label set value " - Stretch Goal"
+$execute if data storage mct:players p$(id){goal_mode:"stretch"} run data modify storage mct:temp goal_fmt.label set value "Stretch Goal"
 $execute if data storage mct:players p$(id){goal_mode:"stretch"} run data modify storage mct:temp goal_fmt.val set from storage mct:players p$(id).stretch_goal
 
 $data modify storage mct:temp goal_fmt.id set value $(id)

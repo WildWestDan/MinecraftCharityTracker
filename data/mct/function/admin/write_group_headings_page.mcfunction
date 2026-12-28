@@ -1,0 +1,1 @@
+$data modify storage mct:temp export.pages append value "Headings\n$(title)\n$(total)\n$(goal)\n\n-------------------\nEdit lines 2-4 to change the Group Display. Blank = default. Don't change line 1!"

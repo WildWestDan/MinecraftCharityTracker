@@ -33,5 +33,8 @@ scoreboard players set @s mct_admin 200
 function mct:admin/select_group_milestone
 scoreboard players reset @s mct_admin
 
+function mct:boards/update_global_title
+function mct:donos/update_group_display
+
 tellraw @s [{"text":"<MCT> ","color":"aqua"},{"text":"Nice work! Your Group Milestones & goals magically went from your book to the Display on your right! Feel free to trash that book now.","color":"white"}]
 tellraw @s [{"text":"<MCT> ","color":"aqua"},{"text":"Remember, each fundraiser with their own color can swap their Display between their ","color":"white"},{"text":"[Personal Display]","color":"gold","bold":true,"click_event":{"action":"run_command","command":"trigger mct_view set 1"}},{"text":" and the ","color":"white"},{"text":"[Global Display]","color":"gold","bold":true,"click_event":{"action":"run_command","command":"trigger mct_view set 2"}},{"text":" from the main menu!","color":"white"}]

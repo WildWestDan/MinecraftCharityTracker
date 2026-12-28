@@ -2,6 +2,7 @@ scoreboard players set #has_saved mct_const 0
 $execute unless data storage mct:players p$(id){campaign_goal:"Not Set"} run scoreboard players set #has_saved mct_const 1
 $execute store result score #saved_len mct_const run data get storage mct:players p$(id).milestones
 execute if score #saved_len mct_const matches 1.. run scoreboard players set #has_saved mct_const 1
+$execute if data storage mct:players p$(id).labels run scoreboard players set #has_saved mct_const 1
 execute if score #has_saved mct_const matches 0 run return 0
 
 # Build Page 1 from campaign_goal & stretch_goal
@@ -17,6 +18,7 @@ scoreboard players set #exp_i mct_const 0
 execute if score #exp_i mct_const < #saved_len mct_const run function mct:books/export_ms_loop
 
 # Spawn the pre-filled book via macro
+function mct:books/add_headings_page with storage mct:temp export
 function mct:books/give_prefilled_book with storage mct:temp export
 
 tellraw @s [{"text":"<MCT> ","color":"aqua"},{"text":"Here's your saved Milestone Book! Edit any page, hold it in your main hand, and click ","color":"white"},{"text":"[Save Book]","color":"gold","bold":true,"click_event":{"action":"run_command","command":"trigger mct_book set 2"}},{"text":" to update your Goals and Milestones.","color":"white"}]

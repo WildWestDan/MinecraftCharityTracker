@@ -36,4 +36,10 @@ scoreboard players set @s milestones 2
 function mct:milestones/select_milestone
 scoreboard players reset @s milestones
 
+# Refresh headings and totals
+function mct:boards/update_personal_title with storage mct:temp book
+function mct:donos/update_personal_display
+function mct:boards/update_global_title
+function mct:donos/update_group_display
+
 tellraw @s [{"text":"<MCT> ","color":"aqua"},{"text":"Nice work! Your Milestones & goals magically went from your book to the Display on your right (probably had something to do with redstone)! If you ever want to add, remove, or edit your milestones & goals, you can request a fresh copy of your edited book from the Personal Config menu. You don't need to keep the one in your hand anymore.","color":"white"}]

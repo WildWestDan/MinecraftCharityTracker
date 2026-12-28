@@ -9,3 +9,5 @@ $scoreboard players reset .Spacer1 mct_p$(id)
 $scoreboard players reset .Spacer2 mct_p$(id)
 $scoreboard players reset .Goal mct_p$(id)
 $scoreboard players reset .ServerTotal mct_p$(id)
+$scoreboard objectives modify mct_p$(id) displayname {"text":"FUNDRAISING","color":"yellow","bold":true}
+data remove storage mct:global solo_labels
