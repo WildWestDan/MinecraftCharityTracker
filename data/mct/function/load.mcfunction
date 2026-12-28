@@ -7,6 +7,8 @@ scoreboard objectives add mct_last_amt dummy
 scoreboard objectives add mct_last_grp dummy
 scoreboard objectives add mct_server_optin dummy
 scoreboard objectives add mct_blank dummy " "
+scoreboard objectives add mct_epoch dummy
+scoreboard players add #free_epoch mct_slots 0
 
 # ------------ TRIGGERS ------------
 scoreboard objectives add MCT trigger

@@ -70,6 +70,6 @@
   ],
   "exit_action": {
     "label": { "text": "← Main Menu", "color": "light_purple" },
-    "action": { "type": "show_dialog", "dialog": "mct:main_menu" }
+    "action": { "type": "run_command", "command": "trigger MCT set 1" }
   }
 }
