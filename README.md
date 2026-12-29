@@ -126,7 +126,8 @@ Page two is the headings page in both the personal and group milestone books. It
 ![Visual Description of which heading is which.](https://github.com/user-attachments/assets/10319f66-dbfc-45f1-869c-f619ecc09337)
 
 Custom Headings Notes:
-- Make sure that you keep the lines in the same order.
+- Make sure that you keep the lines in the same order.\*
+  - \*"Group Total" isn't in your personal milestone book. That one comes from the group book.
 - Any lines you leave blank will be reset to default, but if you delete a line and the rest move up one everything will be weird!
 - The "Stretch Goal" text can't be changed. If anyone comes up with a really compelling reason I'll add it in when I'm being less lazy.
 - The headings in your personal milestones book ONLY change your personal display, not anyone else's.\*
