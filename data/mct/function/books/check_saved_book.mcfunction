@@ -13,12 +13,14 @@ $execute if data storage mct:players p$(id){stretch_goal:"Not Set"} run data mod
 
 function mct:books/build_page1 with storage mct:temp export
 
-# Loop through saved milestones to build Pages 2+
+# Page 2: headings
+function mct:books/add_headings_page with storage mct:temp export
+
+# Loop through saved milestones to build Pages 3+
 scoreboard players set #exp_i mct_const 0
 execute if score #exp_i mct_const < #saved_len mct_const run function mct:books/export_ms_loop
 
 # Spawn the pre-filled book via macro
-function mct:books/add_headings_page with storage mct:temp export
 function mct:books/give_prefilled_book with storage mct:temp export
 
 tellraw @s [{"text":"<MCT> ","color":"aqua"},{"text":"Here's your saved Milestone Book! Edit any page, hold it in your main hand, and click ","color":"white"},{"text":"[Save Book]","color":"gold","bold":true,"click_event":{"action":"run_command","command":"trigger mct_book set 2"}},{"text":" to update your Goals and Milestones.","color":"white"}]
