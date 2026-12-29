@@ -41,10 +41,10 @@ A Java Minecraft datapack (26.x/1.21.11+) designed to let you manually add your 
 
 ## Add-On Datapacks
 Installed separately.
-#### [Pause Button Add-On](https://modrinth.com/datapack/mmt_pauseaddon)
+#### [Pause Button Add-On](https://modrinth.com/datapack/mct_pauseaddon)
 - Adds a pause button to the Minecraft Main (Pause) Menu to open this datapack's menus easier.
 ![Minecraft's Game Menu with the Minecraft Charity Tracker button added.](https://github.com/user-attachments/assets/57091c36-c305-4243-99d9-42a02ce0e922)
-#### [Quick Actions Add-On](https://modrinth.com/datapack/mmt_quickaddon)
+#### [Quick Actions Add-On](https://modrinth.com/datapack/mct_quickaddon)
 - Let you use your quick actions button in Minecraft to open this datapack's menus easier.
 
 
