@@ -1,4 +1,4 @@
-![An in-game "NEW DONATION" alert, with a scoreboard display on the right showing the group, personal, and on-server totals, three milestones, and the campaign goal.](https://github.com/user-attachments/assets/dd1f1aeb-e3cd-4ba7-beee-ad125ffeaf67)
+![An in-game "NEW DONATION" alert, with a scoreboard display on the right showing the group, personal, and on-server totals, three milestones, and the campaign goal.](https://github.com/user-attachments/assets/f62b9bed-feee-41e4-b16a-3b16e37df0c3)
 
 # Minecraft Charity Tracker
 
@@ -50,7 +50,9 @@ A Java Minecraft datapack (26.x/1.21.11+) designed to let you manually add your 
 Installed separately.
 #### [Pause Button Add-On](https://modrinth.com/datapack/mct_pauseaddon)
 - Adds a "Minecraft Charity Tracker" button to the Minecraft Pause Menu to open this datapack's menus more easily.
+
 ![Minecraft's Pause Menu with the Minecraft Charity Tracker button added.](https://github.com/user-attachments/assets/57091c36-c305-4243-99d9-42a02ce0e922)
+
 #### [Quick Actions Add-On](https://modrinth.com/datapack/mct_quickaddon)
 - Lets you use your quick actions button in Minecraft to open this datapack's menus more easily.
 
@@ -62,10 +64,14 @@ When you first initialize the datapack, it will start a series of menu dialogs a
 - After restart, log into your singleplayer world or server and type `/reload`
   - *You must have commands enabled on a singleplayer world or be OP on a server*.
 - Click the [Initialize] text in the chat window to run the initial setup function for the datapack.
+
 ![Minecraft chat message with the Initialize text button](https://github.com/user-attachments/assets/664b80b8-d110-4170-b58c-4dee98d8df3c)
+
 - Confirm the command execution (`/function mct:init`) to actually start the initialization.
   - *This is the part that requires OP on the server. Regular server members can't run functions directly. Once the initialization is complete, everything else is done with triggers which are open to all players. The more you know!*
+
 ![Command Execution warning with Run Command and Back buttons.](https://github.com/user-attachments/assets/416743e2-919b-4f6a-9f37-f355e3b33a40)
+
 - Next decide which mode you are planning to use the tracker in.
   - **Solo Fundraiser**
     - Are you a *solo fundraiser* on a singleplayer world, or the only one fundraising on a multiplayer server? Choose "Solo Fundraiser" and you'll be able to see your own totals and milestones etc. but no one else on the server needs to!
@@ -73,18 +79,24 @@ When you first initialize the datapack, it will start a series of menu dialogs a
     - Are you a server full of fundraisers *all working towards one goal* but you don't care about seeing your own campaign information? Choose "Group Total Only" and there's only one global display that everyone shares.
   - **Group & Individual Displays**
     - Are you a server full of fundraisers and you have a group goal but *ALSO* want to have your own campaign information right in front of you? Choose "Group & Individual Displays" to be able to switch back and forth between looking at your own campaign information, the group information, or nothing at all. All without affecting what the other fundraisers are showing!
+
 ![Initial setup menu with three buttons to let players choose what mode they want to use the datapack in](https://github.com/user-attachments/assets/61ae9c1f-9005-45b0-845d-a82359bf0c8e)
 
 ## User Guide
 ### Choose Your Color
 - From the `Main Menu` (`/trigger MCT` or one of the [Add-On](#add-on-datapacks) datapacks listed above) select `Personal Config`.
+
 ![The Main Menu dialog window with the 8 buttons available](https://github.com/user-attachments/assets/8eca99b1-c6b8-4daf-8873-f7b703b06642)
+
 - Select "Choose Fundraiser Color."
+
 ![The Personal Config menu that lets you choose/remove a fundraiser color or create/edit milestones and more.](https://github.com/user-attachments/assets/ac459f91-a532-465d-be6e-faa43cf7661e)
+
 - Pick your favorite color that's not already taken.
   - If you're a Solo Fundraiser on a multiplayer server, you can choose "White" so you don't stand out. Or choose to stand out, I'm not your dad!
   - There can only be one fundraiser per color. Some of these are easier to read than others, so there's a "Remove Fundraiser Color" button there as well.
   - **NOTE:** *Removing your color will delete all your campaign data, so try a few colors before getting too far down the next steps!*
+
 ![The Choose Your Team Color menu with a button for each of the 16 Minecraft color options.](https://github.com/user-attachments/assets/1232403f-48fe-4c8e-9e0f-466fa5da1e21)
 
 ### Creating Your Goals and Milestones
@@ -111,7 +123,7 @@ This process is the same for individual fundraisers' goals & milestones and the 
 
 Page two is the headings page in both the personal and group milestone books. It has to have "Headings" at the top of the page.
 
---- [INSERT DISPLAY IMAGE HERE] --
+![Visual Description of which heading is which.](https://github.com/user-attachments/assets/10319f66-dbfc-45f1-869c-f619ecc09337)
 
 Custom Headings Notes:
 - Make sure that you keep the lines in the same order.
@@ -127,6 +139,10 @@ What changes when you customize the Group Headings:
 - Group Total - Changes the Group Total on **all** Personal Displays
 - Group Goal - Changes for all who look at the Global Display
 
+Custom Headings Example:
+
+![Personal Display in Split mode with custom headings: Fundraising Fun!, Group Total, Total Total, World Total, and Campaign Goalie which doesn't even make sense...](https://github.com/user-attachments/assets/26b679b6-af1d-4ca0-a4fc-7ebe2bd6005a)
+
 #### All Other Milestone Pages
 ![Page Three of either milestone book showing the first example milestone. Described in more detail below.](https://github.com/user-attachments/assets/77309484-e604-48f0-a653-a10b1d13177f)
 
@@ -140,10 +156,12 @@ What changes when you customize the Group Headings:
  !! DO NOT SIGN THE BOOK !!
 
  - If you still see the chat message with the [Save Book] or [Save Group Book] text, you can simply click that and it will save whichever book you're working on.
+
 ![A Minecraft chat message with the Save Book text](https://github.com/user-attachments/assets/19d2cb7b-9f01-4167-8ff8-c8b686d73981)
 
 - If that text has scrolled away, you can save from the `Personal Config Menu` (`Main Menu > Personal Config`) or the `Group Config Menu` (`Main Menu > Group Config (OP)`). The buttons are the same color on each.
   - You can trash that book now. We'll see how to get it back in the [next section](#updating-your-goals-and-milestones-later).
+
 ![The Personal Config menu with the Save/Update button](https://github.com/user-attachments/assets/ac459f91-a532-465d-be6e-faa43cf7661e)
 
 ### Updating Your Goals and Milestones Later
@@ -158,6 +176,7 @@ What changes when you customize the Group Headings:
 - All of the dollar amounts for the milestones you put in your book will appear here.
   - Select the dollar amount that is next highest above your current total collected for the year. That will put that milestone and the next two (or fewer) milestones on your display.
   - **NOTE:** *It should automatically change the text at the bottom of your display from "Goal" to "Stretch" (and back) when you activate the milestone that would have the stretch goal next, or when your total goes above your campaign goal. There are also menu buttons to manually swap them back and forth.*
+
 ![The Milestone switching chat message with multiple dollar amounts that you can click on](https://github.com/user-attachments/assets/c18a8fec-5054-4e9f-8e8d-8cbb9281b283)
 
 ### Adding and Subtracting Donations
@@ -174,6 +193,7 @@ It sorta feels like this should have been first, right? But we got here in the e
   - Push the "Subtract Amount" button if you made an error and you are correcting it. It shouldn't let you go negative.
     - This will not send out an alert to the whole server, so no one will know you can't do math.
   - There is also an "Undo Last" button in the `Donations` menu as well as in the chat message whenever you add or subtract a donation. Just in case! *You can only undo once.*
+
 ![The Donations Menu with its two number fields and Add and Subtract buttons.](https://github.com/user-attachments/assets/7e2ef2f1-980b-42a7-b20b-49c711135dd2)
 
 ### Sync and Split Totals
@@ -181,7 +201,7 @@ When fundraising with a group of people on a server you can add all your totals 
 
 **Split** mode is an option for individuals playing on a server using **Group** mode. It gives individual users an extra set of buttons in their `Donations Menu` that allow that user to add, subtract, or set their own totals WITHOUT affecting the group total as well as adding and subtracting WHILE affecting the group total!
 
----- [INSERT IMAGE HERE!!] ----
+![The Split mode donations menu with buttons to add/subtract with the group or without as well as setting personal total.](https://github.com/user-attachments/assets/a8870704-42b5-448c-8c3b-337b6ef97774)
 
 #### Notes about Sync vs. Split mode
 - In **Sync** mode, every donation (and correction) counts towards the group goal.
@@ -210,6 +230,7 @@ There are three display modes:
 
 To switch your Display, click one of the buttons in the `Main Menu` (`/trigger MCT`).
 - **NOTE:** *Swapping Displays only affects YOUR view and not the view of everyone else on the server EXCEPT in **Group Total Only** mode.*
+
 ![The Main Menu dialog window with the 8 buttons available](https://github.com/user-attachments/assets/8eca99b1-c6b8-4daf-8873-f7b703b06642)
 
 ### Group Config
