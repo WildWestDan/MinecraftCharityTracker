@@ -1,4 +1,4 @@
-![An in-game screenshot of a donation alert with fundraising totals, goals, and milestones on the right side of the screen.](https://github.com/user-attachments/assets/9e8cfcc3-1aa9-4ab9-af9e-f52d5d5dca98)
+![An in-game screenshot of a donation alert with fundraising totals, goals, and milestones on the right side of the screen.](https://github.com/user-attachments/assets/dd1f1aeb-e3cd-4ba7-beee-ad125ffeaf67)
 
 # Minecraft Charity Tracker
 
