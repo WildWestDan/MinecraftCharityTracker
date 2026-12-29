@@ -36,7 +36,8 @@ A Java Minecraft datapack (26.x/1.21.11+) designed to let you manually add your 
   - [Group Config](#group-config)
 - [AI Disclosure](#contains-ai-generated-code)
 
-## Installation
+<h2 id="installation">Installation</h2>
+
 1. Download the latest `.zip` from the **[Releases](https://github.com/WildWestDan/MinecraftCharityTracker/releases)** tab.
 2. Drop the file into your world's `datapacks/` folder.
 3. **Singleplayer:** Save and Quit to Title. **Multiplayer Server:** fully restart your server. `/reload` will NOT work yet.
@@ -46,7 +47,8 @@ A Java Minecraft datapack (26.x/1.21.11+) designed to let you manually add your 
 
 ![Minecraft warning message when loading a singleplayer world that uses the dialog feature](https://github.com/user-attachments/assets/3cae02b7-36bb-4376-847f-634d73d4606a)
 
-## Add-On Datapacks
+<h2 id="add-on-datapacks">Add-On Datapacks</h2>
+
 Installed separately.
 #### [Pause Button Add-On](https://modrinth.com/datapack/mct_pauseaddon)
 - Adds a "Minecraft Charity Tracker" button to the Minecraft Pause Menu to open this datapack's menus more easily.
@@ -57,7 +59,7 @@ Installed separately.
 - Lets you use your quick actions button in Minecraft to open this datapack's menus more easily.
 
 
-## Initial Configuration
+<h2 id="initial-configuration">Initial Configuration</h2>
 
 When you first initialize the datapack, it will start a series of menu dialogs and clickable chat messages that should walk you through most of setting up. But if you get stuck, it's spelled out in my usual overly wordy descriptions below.
 
@@ -82,9 +84,10 @@ When you first initialize the datapack, it will start a series of menu dialogs a
 
 ![Initial setup menu with three buttons to let players choose what mode they want to use the datapack in](https://github.com/user-attachments/assets/61ae9c1f-9005-45b0-845d-a82359bf0c8e)
 
-## User Guide
-### Choose Your Color
-- From the `Main Menu` (`/trigger MCT` or one of the [Add-On](#add-on-datapacks) datapacks listed above) select `Personal Config`.
+<h2 id="user-guide">User Guide</h2>
+<h3 id="choose-your-color">Choose Your Color</h3>
+
+From the `Main Menu` (`/trigger MCT` or one of the [Add-On](#add-on-datapacks) datapacks listed above) select `Personal Config`.
 
 ![The Main Menu dialog window with the 8 buttons available](https://github.com/user-attachments/assets/8eca99b1-c6b8-4daf-8873-f7b703b06642)
 
@@ -99,7 +102,8 @@ When you first initialize the datapack, it will start a series of menu dialogs a
 
 ![The Choose Your Team Color menu with a button for each of the 16 Minecraft color options.](https://github.com/user-attachments/assets/1232403f-48fe-4c8e-9e0f-466fa5da1e21)
 
-### Creating Your Goals and Milestones
+<h3 id="creating-your-goals-and-milestones">Creating Your Goals and Milestones</h3>
+
 DO NOT SIGN THE BOOK
 
 *This next part is going to move into a written book. I cannot emphasize enough how much you DO NOT want to sign this book. If you sign the book, any typing and editing you put into that book was wasted and you'll have to do it again. I'm gonna say that again later.*
@@ -108,7 +112,8 @@ This process is the same for individual fundraisers' goals & milestones and the 
 - The datapack just dropped a partially filled out book as a template for how to set your goals, stretch goals *(optional)* and milestones *(optional)* into your inventory.
 - Open the book. You know you want to. Also you have to or we're not getting any further!
 
-#### Page One: Monetary Campaign/Group Goals
+<h4 id="page-one-monetary-campaigngroup-goals">Page One: Monetary Campaign/Group Goals</h4>
+
 ![Page one of the personal milestones book. Described in more detail below](https://github.com/user-attachments/assets/6d0f755f-7f8e-41ee-be07-d2eb1e52dd39)
 
 - The book is very specifically formatted to let the datapack read from it.
@@ -118,7 +123,8 @@ This process is the same for individual fundraisers' goals & milestones and the 
   - The top line will always require a dollar sign ($) followed by numerals only, except for the [headings page](#page-two-the-headings-page). *(Sorry French-Canadian fundraisers, it can't be the other way around!)*
   - On the first page, the second line is the same format.
 
-#### Page Two: The Headings Page
+<h4 id="page-two-the-headings-page">Page Two: The Headings Page</h4>
+
 !! You MUST leave line 1 as "Headings" or your headings will be added as your first milestone (and that'll look super weird). !!
 
 Page two is the headings page in both the personal and group milestone books. It has to have "Headings" at the top of the page.
@@ -144,7 +150,8 @@ Custom Headings Example:
 
 ![Personal Display in Split mode with custom headings: Fundraising Fun!, Group Total, Total Total, World Total, and Campaign Goalie which doesn't even make sense...](https://github.com/user-attachments/assets/26b679b6-af1d-4ca0-a4fc-7ebe2bd6005a)
 
-#### All Other Milestone Pages
+<h4 id="all-other-milestone-pages">All Other Milestone Pages</h4>
+
 ![Page Three of either milestone book showing the first example milestone. Described in more detail below.](https://github.com/user-attachments/assets/77309484-e604-48f0-a653-a10b1d13177f)
 
 - All the rest of the pages (Pages 3+) are for your Campaign Milestones. You enter one milestone per page in ascending order.
@@ -165,13 +172,15 @@ Custom Headings Example:
 
 ![The Personal Config menu with the Save/Update button](https://github.com/user-attachments/assets/ac459f91-a532-465d-be6e-faa43cf7661e)
 
-### Updating Your Goals and Milestones Later
+<h3 id="updating-your-goals-and-milestones-later">Updating Your Goals and Milestones Later</h3>
+
 - In the image above, you see the "Create / Edit Milestones" button? Any time you want to change a goal, click that and the datapack will give you a new book with all your current goals and milestones pre-populated. Follow the [same steps](#creating-your-goals-and-milestones) to save your updates.
   - **NOTE:** *Saving the book completely overwrites ALL goals and milestones, so don't just fill out one page trying to add it to the end of your current milestones. Deleting the headings page will keep your default or customized headings the way they are.*
  
 !! I REALLY WANT YOU TO NOT SIGN THE BOOK !!
 
-### Choosing Your Milestones
+<h3 id="choosing-your-milestones">Choosing Your Milestones</h3>
+
 *This is something that won't be important right away, but I'm putting it here just to keep it all together.*
 - Click the "Select Visible Milestones" button on the `Main Menu` (`/trigger MCT`) or `Group Config Menu` (`Main Menu > Group Config (OP)`) and a chat message will appear.
 - All of the dollar amounts for the milestones you put in your book will appear here.
@@ -180,7 +189,8 @@ Custom Headings Example:
 
 ![The Milestone switching chat message with multiple dollar amounts that you can click on](https://github.com/user-attachments/assets/c18a8fec-5054-4e9f-8e8d-8cbb9281b283)
 
-### Adding and Subtracting Donations
+<h3 id="adding-and-subtracting-donations">Adding and Subtracting Donations</h3>
+
 It sorta feels like this should have been first, right? But we got here in the end. Honestly, if you're still reading this, you're a champ!
 - Open the `Main Menu` (`/trigger MCT` or one of the [Add-On](#add-on-datapacks) datapacks listed above) and click the "Add / Remove Donation" button on the top. If you made it to here and this is the step you got stuck on, I'm almost impressed.
 - There are two text fields here. The top field is for dollars, and the bottom field is for cents.
@@ -197,7 +207,8 @@ It sorta feels like this should have been first, right? But we got here in the e
 
 ![The Donations Menu with its two number fields and Add and Subtract buttons.](https://github.com/user-attachments/assets/7e2ef2f1-980b-42a7-b20b-49c711135dd2)
 
-### Sync and Split Totals
+<h3 id="sync-and-split-totals">Sync and Split Totals</h3>
+
 When fundraising with a group of people on a server you can add all your totals together. Some groups will want all their individual totals to combine into one big group total regardless of whether they were playing in that world at the time of the donations. That's how the datapack works by default in **Group** mode. But some groups may want ONLY the donations received WHILE playing on that server to count towards the group, but an individual may still want to display their OWN campaign total as well as how much they've raised while playing in the world and contributing towards the server's group total. That's where **Split** mode comes in!
 
 **Split** mode is an option for individuals playing on a server using **Group** mode. It gives individual users an extra set of buttons in their `Donations Menu` that allow that user to add, subtract, or set their own totals WITHOUT affecting the group total as well as adding and subtracting WHILE affecting the group total!
@@ -212,7 +223,7 @@ When fundraising with a group of people on a server you can add all your totals 
 - The NEW DONATION alert only appears for donations that count toward the group.
 - Undo reverses exactly what your last donation changed, even if you've switched modes since.
 
-### Switching Displays
+<h3 id="switching-displays">Switching Displays</h3>
 
 ![The personal Display with two milestones and an active Stretch Goal](https://github.com/user-attachments/assets/ec291cbb-d61d-44fd-a0c0-ffa4cc70c174)
 
@@ -234,12 +245,13 @@ To switch your Display, click one of the buttons in the `Main Menu` (`/trigger M
 
 ![The Main Menu dialog window with the 8 buttons available](https://github.com/user-attachments/assets/8eca99b1-c6b8-4daf-8873-f7b703b06642)
 
-### Group Config
+<h3 id="group-config">Group Config</h3>
+
 The person who ran the initialization function is automatically given permission to access the `Group Config` menu. 
 - To give others (or yourself if you didn't do the initialization) access to the `Group Config` menu, an OP can type `/tag <player> add mct_grant_group_config` in chat. That will give them permanent access to the `Group Config` menu.
 - To remove it, an OP can type `/tag <player> remove mct_grant_group_config`.
 
-#### Contains AI-generated code
+<h4 id="contains-ai-generated-code">Contains AI-generated code</h4>
 <details>
 <summary>About half of this is vibe-coded, even though I wanted to do more myself.</summary>
 
