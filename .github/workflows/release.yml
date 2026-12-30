@@ -15,6 +15,17 @@ jobs:
   build-and-publish:
     if: github.event_name == 'release'
     runs-on: ubuntu-latest
+    env:
+      # Supported Minecraft versions. Sent to Modrinth, and the newest one goes in the zip name.
+      GAME_VERSIONS: |
+        1.21.11
+        26.1
+        26.1.1
+        26.1.2
+        26.2
+        26.3
+        26.4
+        26.4.1
     steps:
       - name: Checkout repository
         uses: actions/checkout@v6
@@ -22,6 +33,14 @@ jobs:
       - name: Strip 'v' prefix from release tag
         id: version
         run: echo "ver=${GITHUB_REF_NAME#v}" >> "$GITHUB_OUTPUT"
+
+      - name: Build zip name
+        id: zip
+        env:
+          VER: ${{ steps.version.outputs.ver }}
+        run: |
+          MC=$(echo "$GAME_VERSIONS" | sed '/^[[:space:]]*$/d' | sort -V | tail -n 1)
+          echo "name=MCT-${VER}-mc${MC}.zip" >> "$GITHUB_OUTPUT"
 
       - name: Inject version into pack.mcmeta
         env:
@@ -34,7 +53,7 @@ jobs:
       - name: Package main datapack zip
         run: |
           mkdir -p dist
-          zip -r "dist/MCT-${{ steps.version.outputs.ver }}.zip" \
+          zip -r "dist/${{ steps.zip.outputs.name }}" \
             pack.mcmeta \
             pack.png \
             data/ \
@@ -56,16 +75,8 @@ jobs:
           changelog: ${{ github.event.release.body }}
           channel: ${{ github.event.release.prerelease && 'beta' || 'release' }}
           loaders: datapack
-          game-versions: |
-            1.21.11
-            26.1
-            26.1.1
-            26.1.2
-            26.2
-            26.3
-            26.4
-            26.4.1
-          files: dist/MCT-${{ steps.version.outputs.ver }}.zip
+          game-versions: ${{ env.GAME_VERSIONS }}
+          files: dist/${{ steps.zip.outputs.name }}
 
   sync-readme:
     runs-on: ubuntu-latest
