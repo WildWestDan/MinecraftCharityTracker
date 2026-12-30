@@ -14,3 +14,6 @@ scoreboard players reset @s mct_last_amt
 scoreboard players reset @s mct_last_grp
 
 tellraw @s [{"text":"<MCT> ","color":"aqua"},{"text":"You left your fundraiser color. That color is now open for others.","color":"white"}]
+
+# Last color gone, but the Global Display is still showing -> ask whether to hide it
+execute if score #active_count mct_const matches 0 if score #is_group_mode mct_const matches 1 unless score #hide_global mct_const matches 1 run function mct:onboarding/ask_hide_global

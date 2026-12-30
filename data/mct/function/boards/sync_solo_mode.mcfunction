@@ -3,10 +3,13 @@ scoreboard players set #active_count mct_const 0
 scoreboard players set #chk_i mct_const 0
 function mct:boards/count_slots_loop
 
-# 1. If 2+ active fundraisers -> Always Group Mode & show global sidebar
+# 0. Switching from Solo to Group -> clear the solo fundraiser's goals off the Global Display and show it
+execute if score #active_count mct_const matches 2.. if score #is_group_mode mct_const matches 0 run function mct:admin/clear_group_data
+execute if score #active_count mct_const matches 2.. if score #is_group_mode mct_const matches 0 run scoreboard players set #hide_global mct_const 0
+execute if score #active_count mct_const matches 2.. if score #is_group_mode mct_const matches 0 run scoreboard objectives setdisplay sidebar mct_global
+
+# 1. If 2+ active fundraisers -> Always Group Mode
 execute if score #active_count mct_const matches 2.. run scoreboard players set #is_group_mode mct_const 1
-execute if score #active_count mct_const matches 2.. run scoreboard players set #hide_global mct_const 0
-execute if score #active_count mct_const matches 2.. run scoreboard objectives setdisplay sidebar mct_global
 execute if score #active_count mct_const matches 2.. if score .Header mct_global matches 80 run scoreboard players display name .Header mct_global {"text":"GROUP MILESTONES","color":"gold"}
 
 # 2. If dropping from 2+ players down to 1 -> lock Group Mode temporarily and ask whether to switch to Solo Mode
@@ -30,5 +33,5 @@ execute if score #active_count mct_const matches 1 unless score #group_locked mc
 scoreboard players operation #prev_active_count mct_const = #active_count mct_const
 function mct:boards/update_global_title
 function mct:admin/update_group_goal
-function mct:donos/update_group_display
 function mct:boards/refresh_all_personal_totals
+function mct:donos/update_group_display

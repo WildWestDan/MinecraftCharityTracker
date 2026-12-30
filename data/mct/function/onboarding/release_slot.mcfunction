@@ -1,3 +1,9 @@
+# Solo Mode only: the whole total belongs to this fundraiser, so clear it and their goals from the Global Display
+$execute if score #slot_$(id) mct_slots matches 1 if score #is_group_mode mct_const matches 0 run scoreboard players set #group_cents mct_const 0
+$execute if score #slot_$(id) mct_slots matches 1 if score #is_group_mode mct_const matches 0 run function mct:admin/clear_group_data
+$execute if score #slot_$(id) mct_slots matches 1 if score #is_group_mode mct_const matches 0 run scoreboard players set #hide_global mct_const 1
+$execute if score #slot_$(id) mct_slots matches 1 if score #is_group_mode mct_const matches 0 run scoreboard objectives setdisplay sidebar
+
 $scoreboard players set #slot_$(id) mct_slots 0
 $data remove storage mct:players p$(id)
 $scoreboard players reset .Line1 mct_p$(id)

@@ -31,8 +31,8 @@ function mct:books/clear_milestones with storage mct:temp book
 scoreboard players set #p_idx mct_const 1
 execute if score #p_idx mct_const < #page_count mct_const run function mct:books/parse_page_loop
 
-# Load milestones starting at index 0 onto the player's sidebar
-scoreboard players set @s milestones 2
+# Load milestones onto the player's sidebar, keeping their chosen one on top
+function mct:milestones/reselect with storage mct:temp book
 function mct:milestones/select_milestone
 scoreboard players reset @s milestones
 
@@ -42,4 +42,5 @@ function mct:donos/update_personal_display
 function mct:boards/update_global_title
 function mct:donos/update_group_display
 
-tellraw @s [{"text":"<MCT> ","color":"aqua"},{"text":"Nice work! Your Milestones & goals magically went from your book to the Display on your right (probably had something to do with redstone)! If you ever want to add, remove, or edit your milestones & goals, you can request a fresh copy of your edited book from the Personal Config menu. You don't need to keep the one in your hand anymore.","color":"white"}]
+tellraw @s [{"text":"<MCT> ","color":"aqua"},{"text":"Nice work! Your Milestones & goals magically went from your book to the Display on your right (probably had something to do with redstone)!","color":"white"}]
+tellraw @s [{"text":"<MCT> ","color":"aqua"},{"text":"If you ever want to add, remove, or edit your milestones & goals, you can request a fresh copy of your edited book from the Personal Config menu. You don't need to keep the one in your hand anymore.","color":"white"}]

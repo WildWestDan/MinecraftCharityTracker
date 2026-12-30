@@ -1,0 +1,3 @@
+# Lets this player answer once, even though they no longer have a color
+tag @s add mct_last_color
+tellraw @s [{"text":"<MCT> ","color":"aqua"},{"text":"You were the last player with a color, but the Global Display is still showing for everyone. Do you want to hide it?\n","color":"white"},{"text":"[Hide Global Display]","color":"gold","bold":true,"click_event":{"action":"run_command","command":"trigger mct_solo set 2"}},{"text":"  "},{"text":"[Keep It Showing]","color":"gold","bold":true,"click_event":{"action":"run_command","command":"trigger mct_solo set 1"}}]

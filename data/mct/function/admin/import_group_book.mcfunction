@@ -1,6 +1,10 @@
 execute unless items entity @s weapon.mainhand minecraft:writable_book run tellraw @s [{"text":"<MCT> ","color":"red"},{"text":"Hold the Group Milestone Book & Quill in your main hand first!","color":"white"}]
 execute unless items entity @s weapon.mainhand minecraft:writable_book run return 0
 
+# Coming from Solo Mode -> start the Global Display fresh and show it
+execute if score #is_group_mode mct_const matches 0 run function mct:admin/clear_group_data
+execute if score #is_group_mode mct_const matches 0 run scoreboard players set #hide_global mct_const 0
+execute if score #is_group_mode mct_const matches 0 run scoreboard objectives setdisplay sidebar mct_global
 scoreboard players set #group_locked mct_const 1
 function mct:boards/sync_solo_mode
 scoreboard players display name .Header mct_global {"text":"GROUP MILESTONES","color":"gold"}
@@ -23,13 +27,17 @@ execute if data storage mct:temp split{line1:" "} run data modify storage mct:gl
 execute if data storage mct:temp split{line2:""} run data modify storage mct:global data.stretch_goal set value "Not Set"
 execute if data storage mct:temp split{line2:" "} run data modify storage mct:global data.stretch_goal set value "Not Set"
 
+# Start from the group goal, then switch to stretch if it's already reached
+data modify storage mct:global data.goal_mode set value "campaign"
+function mct:admin/check_group_dono_goal
+
 # Parse Pages 2+ into Group Milestones
 data modify storage mct:global data.milestones set value []
 scoreboard players set #p_idx mct_const 1
 execute if score #p_idx mct_const < #page_count mct_const run function mct:admin/parse_group_loop
 
-# Render index 0 onto mct_global
-scoreboard players set @s mct_admin 200
+# Render onto mct_global, keeping the chosen milestone on top
+function mct:admin/reselect_group
 function mct:admin/select_group_milestone
 scoreboard players reset @s mct_admin
 

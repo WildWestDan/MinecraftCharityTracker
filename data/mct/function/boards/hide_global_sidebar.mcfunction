@@ -1,6 +1,5 @@
-# Prevent hiding if 2+ fundraisers are active
-execute if score #is_group_mode mct_const matches 1 run tellraw @s [{"text":"<MCT> ","color":"aqua"},{"text":"Group Mode is active (2+ fundraisers), so the global Display stays on.","color":"white"}]
-execute if score #is_group_mode mct_const matches 1 run return 0
+function mct:boards/check_display_perm
+execute if score #can_show mct_const matches 0 run return run tellraw @s [{"text":"<MCT> ","color":"red"},{"text":"Only an admin or a solo fundraiser can change the Global Display for everyone.","color":"white"}]
 
 scoreboard players set #hide_global mct_const 1
 scoreboard objectives setdisplay sidebar

@@ -1,3 +1,6 @@
+# Solo Mode copies the goal setting from the fundraiser, so leave it alone
+execute if score #is_group_mode mct_const matches 0 run return 0
+
 execute unless data storage mct:global data{goal_mode:"stretch"} run return 0
 
 # Group goal in cents

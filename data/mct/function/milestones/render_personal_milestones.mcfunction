@@ -1,3 +1,6 @@
+# Remember the chosen milestone so the Global Display can match it in Solo Mode
+$execute store result storage mct:players p$(id).sel int 1 run scoreboard players get #sel_idx mct_const
+
 $execute store result score #ms_len mct_const run data get storage mct:players p$(id).milestones
 
 # Reset all 3 milestone slots on mct_p$(id)

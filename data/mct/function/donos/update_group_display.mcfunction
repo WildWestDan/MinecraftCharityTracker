@@ -1,5 +1,9 @@
-scoreboard players operation #g_dol mct_const = #group_cents mct_const
-scoreboard players operation #g_cnt mct_const = #group_cents mct_const
+# Solo fundraiser: show their own total. Otherwise: show the group total
+scoreboard players operation #show_cents mct_const = #group_cents mct_const
+execute if score #is_group_mode mct_const matches 0 if score #prev_active_count mct_const matches 1 run scoreboard players operation #show_cents mct_const = #solo_cents mct_const
+
+scoreboard players operation #g_dol mct_const = #show_cents mct_const
+scoreboard players operation #g_cnt mct_const = #show_cents mct_const
 scoreboard players operation #g_dol mct_const /= #100 mct_const
 scoreboard players operation #g_cnt mct_const %= #100 mct_const
 
@@ -20,3 +24,4 @@ function mct:donos/write_global_line with storage mct:temp gd
 # Loop through all 16 Personal Boards
 scoreboard players set #g_idx mct_const 0
 function mct:donos/group_board_loop
+function mct:admin/update_group_goal

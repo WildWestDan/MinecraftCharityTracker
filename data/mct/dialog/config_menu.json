@@ -52,24 +52,6 @@
         { "text": " towards the server group total.", "color": "white" }
       ],
       "action": { "type": "run_command", "command": "trigger mct_server_total set 1" }
-    },
-    {
-      "label": { "text": "Show Global Display (Solo)", "color": "light_purple" },
-      "width": 165,
-      "tooltip": [
-        { "text": "For solo fundraisers on a multiplayer server:", "color": "yellow" },
-        { "text": "\nShows the tracker Display to everyone else on the server who hasn't claimed a color.", "color": "white" }
-      ],
-      "action": { "type": "run_command", "command": "trigger mct_solo set 1" }
-    },
-    {
-      "label": { "text": "Hide Global Display (Solo)", "color": "light_purple" },
-      "width": 165,
-      "tooltip": [
-        { "text": "For solo fundraisers on a multiplayer server:", "color": "yellow" },
-        { "text": "\nHides the Display from everyone else on the server while keeping yours visible. (Default)", "color": "white" }
-      ],
-      "action": { "type": "run_command", "command": "trigger mct_solo set 2" }
     }
   ],
   "exit_action": {

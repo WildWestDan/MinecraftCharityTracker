@@ -15,6 +15,7 @@ team remove mct_p13
 team remove mct_p14
 team remove mct_p15
 team remove mct_p16
+team remove mct_hide
 
 # Remove all objectives
 scoreboard objectives remove mct_global
@@ -73,6 +74,7 @@ tag @a remove mct_global_view
 tag @a remove mct_joined
 tag @a remove mct_grant_group_config
 tag @a remove mct_setup_pending
+tag @a remove mct_last_color
 data remove storage mct:boards all
 data remove storage mct:players p1
 data remove storage mct:players p2
@@ -123,5 +125,6 @@ data remove storage mct:global labels
 data remove storage mct:global solo_labels
 data remove storage mct:temp head
 data remove storage mct:temp title
+data remove storage mct:temp undo
 
 tellraw @a [{"text":"<MCT> ","color":"red"},{"text":"All scoreboards, teams, and data have been wiped. Run /reload to start fresh.","color":"yellow"}]

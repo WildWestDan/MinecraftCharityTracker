@@ -1,6 +1,7 @@
 execute store result score #ms_len mct_const run data get storage mct:global data.milestones
 scoreboard players operation #sel_idx mct_const = @s mct_admin
 scoreboard players remove #sel_idx mct_const 200
+execute store result storage mct:global data.sel int 1 run scoreboard players get #sel_idx mct_const
 
 scoreboard players reset .Line1 mct_global
 scoreboard players reset .Line2 mct_global

@@ -1,3 +1,6 @@
+# Solo Mode copies the goal setting from the fundraiser, so leave it alone
+execute if score #is_group_mode mct_const matches 0 run return 0
+
 # Only check if currently in "campaign" mode and a stretch goal is set
 execute unless data storage mct:global data{goal_mode:"campaign"} run return 0
 execute if data storage mct:global data{stretch_goal:"Not Set"} run return 0

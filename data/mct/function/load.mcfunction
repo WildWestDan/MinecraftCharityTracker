@@ -9,6 +9,8 @@ scoreboard objectives add mct_server_optin dummy
 scoreboard objectives add mct_blank dummy " "
 scoreboard objectives add mct_epoch dummy
 scoreboard players add #free_epoch mct_slots 0
+execute if score #hide_global mct_const matches 1 if score #is_group_mode mct_const matches 0 run scoreboard objectives setdisplay sidebar
+execute if score #initialized mct_const matches 1 unless score #hide_global mct_const matches 1 run scoreboard objectives setdisplay sidebar mct_global
 
 # ------------ TRIGGERS ------------
 scoreboard objectives add MCT trigger
@@ -88,24 +90,12 @@ team modify mct_p15 color dark_gray
 team add mct_p16 "Black"
 team modify mct_p16 color black
 
-# Bind each team color to its personal scoreboard objective
-scoreboard objectives setdisplay sidebar mct_global
-scoreboard objectives setdisplay sidebar.team.aqua mct_p1
-scoreboard objectives setdisplay sidebar.team.gold mct_p2
-scoreboard objectives setdisplay sidebar.team.green mct_p3
-scoreboard objectives setdisplay sidebar.team.light_purple mct_p4
-scoreboard objectives setdisplay sidebar.team.red mct_p5
-scoreboard objectives setdisplay sidebar.team.yellow mct_p6
-scoreboard objectives setdisplay sidebar.team.blue mct_p7
-scoreboard objectives setdisplay sidebar.team.dark_aqua mct_p8
-scoreboard objectives setdisplay sidebar.team.dark_green mct_p9
-scoreboard objectives setdisplay sidebar.team.dark_purple mct_p10
-scoreboard objectives setdisplay sidebar.team.dark_red mct_p11
-scoreboard objectives setdisplay sidebar.team.dark_blue mct_p12
-scoreboard objectives setdisplay sidebar.team.white mct_p13
-scoreboard objectives setdisplay sidebar.team.gray mct_p14
-scoreboard objectives setdisplay sidebar.team.dark_gray mct_p15
-scoreboard objectives setdisplay sidebar.team.black mct_p16
+# Lets players without a color hide the Global Display (borrows White while it's unclaimed)
+team add mct_hide "Hidden Display"
+team modify mct_hide color white
+
+# Set up the displays the first time only, so hidden ones stay hidden after a restart
+execute unless score #initialized mct_const matches 1 run function mct:boards/bind_displays
 
 # Storage Registry for Looping All 16 Boards
 data modify storage mct:boards all set value [ \

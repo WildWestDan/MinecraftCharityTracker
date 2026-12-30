@@ -13,6 +13,11 @@ $data modify storage mct:temp num.raw set from storage mct:players p$(id).campai
 function mct:milestones/parse_dollar
 scoreboard players operation #cg_val mct_const = #parsed_num mct_const
 
-# If selected milestone >= campaign goal -> switch to stretch; otherwise -> campaign
+# Total raised in whole dollars -> #raised_dol
+$execute store result score #raised_dol mct_const run data get storage mct:players p$(id).cents
+scoreboard players operation #raised_dol mct_const /= #100 mct_const
+
+# Milestone is past the goal, or the goal is already reached -> stretch; otherwise -> campaign
 $execute if score #ms_val mct_const > #cg_val mct_const run data modify storage mct:players p$(id).goal_mode set value "stretch"
-$execute if score #ms_val mct_const < #cg_val mct_const run data modify storage mct:players p$(id).goal_mode set value "campaign"
+$execute if score #cg_val mct_const matches 1.. if score #raised_dol mct_const >= #cg_val mct_const run data modify storage mct:players p$(id).goal_mode set value "stretch"
+$execute if score #ms_val mct_const < #cg_val mct_const if score #raised_dol mct_const < #cg_val mct_const run data modify storage mct:players p$(id).goal_mode set value "campaign"

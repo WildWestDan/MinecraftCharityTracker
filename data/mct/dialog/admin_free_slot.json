@@ -29,6 +29,6 @@
   ],
   "exit_action": {
     "label": { "text": "← Admin Menu", "color": "light_purple" },
-    "action": { "type": "show_dialog", "dialog": "mct:group_menu" }
+    "action": { "type": "run_command", "command": "trigger mct_admin set 1" }
   }
 }

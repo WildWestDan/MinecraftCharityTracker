@@ -7,6 +7,7 @@ execute if score #is_group_mode mct_const matches 1 if data storage mct:global d
 
 execute if score #is_group_mode mct_const matches 0 if data storage mct:global data{goal_mode:"campaign"} run data modify storage mct:temp ggoal.label set from storage mct:global solo_labels.goal
 execute if score #is_group_mode mct_const matches 1 if data storage mct:global data{goal_mode:"campaign"} run data modify storage mct:temp ggoal.label set from storage mct:global labels.goal
+execute if data storage mct:global data{goal_mode:"campaign",stretch_goal:"Not Set"} run function mct:admin/check_group_goal_met
 
 # Copy the goal value
 execute if data storage mct:global data{goal_mode:"campaign"} run data modify storage mct:temp ggoal.val set from storage mct:global data.campaign_goal

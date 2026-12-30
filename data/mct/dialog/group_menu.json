@@ -52,6 +52,23 @@
       "action": { "type": "show_dialog", "dialog": "mct:admin_free_slot" }
     },
     {
+      "label": { "text": "Show Global Display", "color": "light_purple" },
+      "width": 175,
+      "tooltip": [
+        { "text": "Shows the Global Display to everyone on the server.", "color": "white" }
+      ],
+      "action": { "type": "run_command", "command": "trigger mct_solo set 1" }
+    },
+    {
+      "label": { "text": "Hide Global Display", "color": "light_purple" },
+      "width": 175,
+      "tooltip": [
+        { "text": "Hides the Global Display from everyone on the server. Personal Displays stay visible.\n\n", "color": "white" },
+        { "text": "To hide it just for yourself, use Hide Your Display in the Main Menu.", "color": "gray" }
+      ],
+      "action": { "type": "run_command", "command": "trigger mct_solo set 2" }
+    },
+    {
       "label": { "text": "Remove Datapack Data", "color": "red" },
       "width": 175,
       "tooltip": [

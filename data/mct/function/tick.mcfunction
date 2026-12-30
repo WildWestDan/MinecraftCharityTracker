@@ -95,13 +95,20 @@ scoreboard players enable @a mct_leave
 # Solo Settings (1 = Show Global Sidebar, 2 = Hide Global Sidebar, 3 = Keep Group Mode, 4 = Switch to Solo Mode)
 execute as @a[scores={mct_solo=1}] run function mct:boards/show_global_sidebar
 execute as @a[scores={mct_solo=2}] run function mct:boards/hide_global_sidebar
-execute as @a[scores={mct_solo=3}] run function mct:admin/keep_group_mode
-execute as @a[scores={mct_solo=4}] run function mct:admin/unlock_to_solo_mode
+execute as @a[tag=mct_active,scores={mct_solo=3}] run function mct:admin/keep_group_mode
+execute as @a[tag=mct_active,scores={mct_solo=4}] run function mct:admin/unlock_to_solo_mode
+# 5 = Personal Config: only the solo fundraiser gets the Show/Hide Global Display buttons
+execute as @a[tag=mct_active,scores={mct_solo=5}] if score #is_group_mode mct_const matches 0 run dialog show @s mct:config_menu_solo
+execute as @a[tag=!mct_active,scores={mct_solo=5}] if score #is_group_mode mct_const matches 0 run dialog show @s mct:config_menu
+execute as @a[scores={mct_solo=5}] unless score #is_group_mode mct_const matches 0 run dialog show @s mct:config_menu
 scoreboard players reset @a mct_solo
 scoreboard players enable @a mct_solo
 
 # Admin Menu & Actions (Admin tag only)
-execute as @a[tag=mct_grant_group_config,scores={mct_admin=1}] run dialog show @s mct:group_menu
+# Group Config: leave out the Show/Hide Global Display buttons while there's a solo fundraiser
+execute as @a[tag=mct_grant_group_config,scores={mct_admin=1}] if score #is_group_mode mct_const matches 0 if score #prev_active_count mct_const matches 1 run dialog show @s mct:group_menu_solo
+execute as @a[tag=mct_grant_group_config,scores={mct_admin=1}] if score #is_group_mode mct_const matches 0 unless score #prev_active_count mct_const matches 1 run dialog show @s mct:group_menu
+execute as @a[tag=mct_grant_group_config,scores={mct_admin=1}] unless score #is_group_mode mct_const matches 0 run dialog show @s mct:group_menu
 execute as @a[tag=mct_grant_group_config,scores={mct_admin=2}] run function mct:admin/import_group_book
 execute as @a[tag=mct_grant_group_config,scores={mct_admin=3}] run function mct:admin/open_group_picker
 execute as @a[tag=mct_grant_group_config,scores={mct_admin=4}] run function mct:admin/toggle_group_goal

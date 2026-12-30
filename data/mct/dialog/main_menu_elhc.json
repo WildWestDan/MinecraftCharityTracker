@@ -51,7 +51,7 @@
       "tooltip": [
         { "text": "Set up your fundraiser color, edit your Milestones, or adjust group settings.", "color": "white" }
       ],
-      "action": { "type": "show_dialog", "dialog": "mct:config_menu" }
+      "action": { "type": "run_command", "command": "trigger mct_solo set 5" }
     },
     {
       "label": { "text": "Group Config (OP)", "color": "gray" },

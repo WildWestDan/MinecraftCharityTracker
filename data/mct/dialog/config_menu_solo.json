@@ -1,0 +1,80 @@
+{
+  "type": "minecraft:multi_action",
+  "title": { "text": "Personal Config Menu", "color": "aqua" },
+  "columns": 2,
+  "actions": [
+    {
+      "label": { "text": "Create / Edit Milestones", "color": "#B59CFF" },
+      "width": 165,
+      "tooltip": [
+        { "text": "Gives you a Milestone Book & Quill to write or edit your goals and milestones.", "color": "white" }
+      ],
+      "action": { "type": "run_command", "command": "trigger mct_book set 1" }
+    },
+    {
+      "label": { "text": "Save / Update Personal Book", "color": "#B59CFF" },
+      "width": 165,
+      "tooltip": [
+        { "text": "Hold your edited Milestone Book in your main hand and click to save it to your Display.", "color": "white" }
+      ],
+      "action": { "type": "run_command", "command": "trigger mct_book set 2" }
+    },
+    {
+      "label": { "text": "Choose Fundraiser Color", "color": "aqua" },
+      "width": 165,
+      "tooltip": [
+        { "text": "Claim one of the 16 fundraiser colors to start tracking your personal totals.", "color": "white" }
+      ],
+      "action": { "type": "show_dialog", "dialog": "mct:onboarding" }
+    },
+    {
+      "label": { "text": "Remove Fundraiser Color", "color": "white" },
+      "width": 165,
+      "tooltip": [
+        { "text": "Leaves your current fundraiser color and clears your saved personal goals/milestones.", "color": "white" }
+      ],
+      "action": { "type": "show_dialog", "dialog": "mct:leave_confirm" }
+    },
+    {
+      "label": { "text": "Sync Totals", "color": "yellow" },
+      "width": 165,
+      "tooltip": [
+        { "text": "Every addition and subtraction to your total also updates the group total. (Default)", "color": "white" }
+      ],
+      "action": { "type": "run_command", "command": "trigger mct_server_total set 2" }
+    },
+    {
+      "label": { "text": "Split Totals", "color": "yellow" },
+      "width": 165,
+      "tooltip": [
+        { "text": "Track campaign donations and on-server donations separately.\n\nUse this if you want to count", "color": "white" },
+        { "text": " only the money you raised while playing on this server", "color": "red", "italic": true},
+        { "text": " towards the server group total.", "color": "white" }
+      ],
+      "action": { "type": "run_command", "command": "trigger mct_server_total set 1" }
+    },
+    {
+      "label": { "text": "Show Global Display (Solo)", "color": "light_purple" },
+      "width": 165,
+      "tooltip": [
+        { "text": "For solo fundraisers on a multiplayer server:", "color": "yellow" },
+        { "text": "\nShows the tracker Display to everyone else on the server who hasn't claimed a color.", "color": "white" }
+      ],
+      "action": { "type": "run_command", "command": "trigger mct_solo set 1" }
+    },
+    {
+      "label": { "text": "Hide Global Display (Solo)", "color": "light_purple" },
+      "width": 165,
+      "tooltip": [
+        { "text": "For solo fundraisers on a multiplayer server:", "color": "yellow" },
+        { "text": "\nHides the Display from everyone else on the server while keeping yours visible. (Default)", "color": "white" }
+      ],
+      "action": { "type": "run_command", "command": "trigger mct_solo set 2" }
+    }
+  ],
+  "exit_action": {
+    "label": { "text": "← Main Menu", "color": "light_purple" },
+    "width": 165,
+    "action": { "type": "run_command", "command": "trigger MCT set 1" }
+  }
+}

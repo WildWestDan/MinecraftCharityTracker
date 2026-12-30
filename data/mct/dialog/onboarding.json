@@ -4,7 +4,12 @@
   "columns": 2,
   "actions": [
     { "label": { "text": "White", "color": "white" }, 
-      "tooltip": { "text": "This is the best option for a Solo Fundraiser on a multiplayer server.", "color": "yellow" },
+        "tooltip": [
+        { "text": "Solo fundraiser? ", "color": "green" },
+        { "text": "This is the best choice!", "color": "white" },
+        { "text": "\n\nFundraising with a group? ", "color": "red" },
+        { "text": "Please pick another color. Players without a color need White free so they can hide the Global Display.", "color": "white" }
+      ],
     "action": { "type": "run_command", "command": "trigger mct_claim set 13" } },
     { "label": { "text": "Aqua", "color": "aqua" }, "action": { "type": "run_command", "command": "trigger mct_claim set 1" } },
     { "label": { "text": "Gold", "color": "gold" }, "action": { "type": "run_command", "command": "trigger mct_claim set 2" } },

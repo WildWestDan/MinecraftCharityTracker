@@ -1,4 +1,7 @@
 $execute store result score #p_cents mct_const run data get storage mct:players p$(id).cents
+# In Solo Mode, the Global Display shows this total too
+execute if score #is_group_mode mct_const matches 0 run scoreboard players operation #solo_cents mct_const = #p_cents mct_const
+
 scoreboard players operation #p_dol mct_const = #p_cents mct_const
 scoreboard players operation #p_cnt mct_const = #p_cents mct_const
 scoreboard players operation #p_dol mct_const /= #100 mct_const

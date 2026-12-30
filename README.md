@@ -98,8 +98,11 @@ From the `Main Menu` (`/trigger MCT` or one of the [Add-On](#add-on-datapacks) d
 
 ![The Personal Config menu that lets you choose/remove a fundraiser color or create/edit milestones and more.](https://github.com/user-attachments/assets/ac459f91-a532-465d-be6e-faa43cf7661e)
 
+*The two "Global Display (Solo)" buttons only appear if you're a Solo Fundraiser. In **Group** mode, admins have them in the `Group Config (OP)` menu.*
+
 - Pick your favorite color that's not already taken.
-  - If you're a Solo Fundraiser on a multiplayer server, you can choose "White" so you don't stand out. Or choose to stand out, I'm not your dad!
+  - If you're a Solo Fundraiser on a multiplayer server, "White" is the best choice, so you don't stand out. Or choose to stand out, I'm not your dad!
+  - If you're fundraising with a group, please leave "White" open. Players without a color need it to hide the Global Display.
   - There can only be one fundraiser per color. Some of these are easier to read than others, so there's a "Remove Fundraiser Color" button there as well.
   - **NOTE:** *Removing your color will delete all your campaign data, so try a few colors before getting too far down the next steps!*
 
@@ -242,9 +245,11 @@ There are three display modes:
   - This will show when there is more than one player who picked a color or if the datapack was set to **Group Total Only** mode.
 - **No Display (Hide)**
   - This will hide your display. I'm not sure what else to say about it.
+  - It works without a color too, as long as nobody has claimed "White".
+  - In **Group** mode, admins can hide the Global Display for everyone from the `Group Config` menu.
 
 To switch your Display, click one of the buttons in the `Main Menu` (`/trigger MCT`).
-- **NOTE:** *Swapping Displays only affects YOUR view and not the view of everyone else on the server EXCEPT in **Group Total Only** mode.*
+- **NOTE:** *Swapping Displays only affects YOUR view and not the view of everyone else on the server, EXCEPT when a **Solo** fundraiser clicks "Global Display". That turns it on for everyone.*
 
 ![The Main Menu dialog window with the 8 buttons available](https://github.com/user-attachments/assets/8eca99b1-c6b8-4daf-8873-f7b703b06642)
 
