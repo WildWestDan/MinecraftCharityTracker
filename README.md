@@ -18,6 +18,9 @@ A Java Minecraft datapack (26.x/1.21.11+) designed to let you manually add your 
   - **Optional:** Two [Add-On Datapacks](#add-on-datapacks) make the menu easier to open. One adds a button to Minecraft's Pause Menu, and the other lets you assign a keyboard shortcut. *(Or install both!)*
 - **Fully Removable:** I tried as hard as I could to provide an easy push-button "Remove Datapack" function to clean ALL the information off your world if you decide it's not for you, or you just want to start over fresh. (OP Required on servers)
 
+## Links
+[Modrinth](https://modrinth.com/datapack/charity-tracker)  |  [GitHub](https://github.com/WildWestDan/MinecraftCharityTracker)
+
 ## Sections
 - [Installation](#installation)
 - [Add-On Datapacks](#add-on-datapacks)
