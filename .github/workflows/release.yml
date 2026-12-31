@@ -40,7 +40,8 @@ jobs:
           VER: ${{ steps.version.outputs.ver }}
         run: |
           MC=$(echo "$GAME_VERSIONS" | sed '/^[[:space:]]*$/d' | sort -V | tail -n 1)
-          echo "name=MCT-${VER}-mc${MC}.zip" >> "$GITHUB_OUTPUT"
+          # Drop any -mc<version> from the tag so it isn't in the name twice
+          echo "name=MCT-${VER%%-mc*}-mc${MC}.zip" >> "$GITHUB_OUTPUT"
 
       - name: Inject version into pack.mcmeta
         env:
